@@ -1,0 +1,36 @@
+{
+  "ergebnisliste": [
+    {
+      "stellenangebotsart": "ARBEIT",
+      "stellenangebotsTitel": "Web-Entwickler React & PHP / Laravel (m/w/d)",
+      "homeofficemoeglich": true,
+      "datumErsteVeroeffentlichung": "2026-11-23",
+      "externeURL": "https://www.beispiel-web.example/job/123",
+      "firma": "Beispiel Web GmbH",
+      "referenznummer": "12117-YF-54762-YF-S",
+      "entfernung": 14,
+      "vertragsdauer": "KEINE_ANGABE",
+      "stellenlokationen": [
+        { "adresse": { "plz": "44805", "ort": "Bochum" } }
+      ]
+    },
+    {
+      "stellenangebotsart": "ARBEIT",
+      "stellenangebotsTitel": "Senior PHP Fullstack Developer (w/m/d)",
+      "homeofficemoeglich": true,
+      "datumErsteVeroeffentlichung": "2026-11-20",
+      "firma": "Muster Software GmbH",
+      "referenznummer": "10001-1004048536-S",
+      "entfernung": 37,
+      "vertragsdauer": "UNBEFRISTET",
+      "gehaltsspanneVon": 48000,
+      "gehaltsspanneBis": 60000,
+      "stellenlokationen": [
+        { "adresse": { "plz": "40468", "ort": "Düsseldorf" } }
+      ]
+    }
+  ],
+  "maxErgebnisse": 2,
+  "page": 1,
+  "size": 5
+}
