@@ -56,6 +56,9 @@ class Job
     #[ORM\Column(type: Types::DATETIME_IMMUTABLE)]
     private \DateTimeImmutable $firstSeenAt;
 
+    #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
+    private ?\DateTimeImmutable $notifiedAt = null;
+
     public static function fromPosting(JobPosting $p): self
     {
         $job = new self();
@@ -90,4 +93,6 @@ class Job
     public function getStatus(): JobStatus { return $this->status; }
     public function setStatus(JobStatus $status): void { $this->status = $status; }
     public function getFirstSeenAt(): \DateTimeImmutable { return $this->firstSeenAt; }
+        public function getNotifiedAt(): ?\DateTimeImmutable { return $this->notifiedAt; }
+    public function markNotified(): void { $this->notifiedAt = new \DateTimeImmutable(); }
 }
