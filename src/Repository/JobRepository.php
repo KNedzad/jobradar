@@ -33,4 +33,16 @@ class JobRepository extends ServiceEntityRepository
 
         return array_column($rows, 'refnr');
     }
+
+        /** @return Job[] */
+    public function findUnnotified(int $limit = 100): array
+    {
+        return $this->createQueryBuilder('j')
+            ->where('j.notifiedAt IS NULL')
+            ->orderBy('j.publishedAt', 'DESC')
+            ->addOrderBy('j.id', 'DESC')
+            ->setMaxResults($limit)
+            ->getQuery()
+            ->getResult();
+    }
 }
